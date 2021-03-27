@@ -5,4 +5,6 @@ The Simpsons Movie hasn’t been dubbed or subtitled into any African languages.
 * Southern Sotho 🇿🇦
 * Swahili 🇹🇿 
 * Hausa 🇳🇬
-* 
+* Igbo 🇳🇬 
+* Malagasy 🇲🇬 
+* Shona 🇿🇼 
